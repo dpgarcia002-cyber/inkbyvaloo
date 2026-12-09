@@ -1,0 +1,519 @@
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="PANKOS: banderillas coreanas deliciosas, crujientes y llenas de sabor.">
+  <meta name="author" content="Diana García">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PANKOS | Banderillas coreanas</title>
+
+  <!-- ICONOS FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- ESTILOS CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="site-header" id="inicio">
+
+    <div class="container header-inner">
+
+      <a href="#inicio" class="logo">
+        <img src="img/logo-pankos.png" alt="Logo PANKOS">
+      </a>
+
+      <nav class="main-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mobile-menu">
+
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- MENÚ PARA CELULAR -->
+  <nav class="mobile-nav" id="mobile-menu" hidden>
+
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+
+  </nav>
+
+
+  <main>
+
+    <!-- PORTADA PRINCIPAL -->
+    <section class="intro" id="nosotros">
+
+      <p class="eyebrow">UN ANTOJO CON MUCHO SABOR</p>
+
+      <h1 class="intro-title">
+        ¡ANTOJOS QUE<br>
+        <span>ENAMORAN!</span>
+      </h1>
+
+      <p class="intro-description">
+        En PANKOS llevamos el sabor de Corea hasta ti con
+        banderillas crujientes, deliciosas y preparadas
+        para disfrutar cada mordida.
+      </p>
+
+      <a class="primary-button" href="#productos">
+        Descubre el menú
+      </a>
+
+    </section>
+
+
+    <!-- GALERÍA PRINCIPAL -->
+    <section class="gallery">
+
+      <!-- IMAGEN 1 -->
+      <article class="media-card">
+
+        <img
+          class="media-card__media"
+          src="img/HERO1.jpeg"
+          alt="Banderillas coreanas PANKOS"
+          loading="lazy">
+
+        <div class="media-card__shade"></div>
+
+        <div class="media-card__content">
+
+          <p class="media-card__number">
+            PANKOS · HECHO PARA DISFRUTAR
+          </p>
+
+          <h2 class="media-card__title">
+            CRUJIENTES<br>
+            POR FUERA
+          </h2>
+
+          <a class="media-card__link" href="#productos">
+            Conoce nuestros sabores <span>↗</span>
+          </a>
+
+        </div>
+
+      </article>
+
+
+      <!-- VIDEO -->
+      <article class="media-card video-card" data-video-card>
+
+        <video
+          class="media-card__media"
+          data-hover-video
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/HERO2.jpeg">
+
+          <source src="img/HEROVIDEO.mp4" type="video/mp4">
+
+          Tu navegador no puede reproducir este video.
+
+        </video>
+
+        <div class="media-card__shade"></div>
+
+        <div class="media-card__content">
+
+          <p class="media-card__number">
+            EL ANTOJO ESTÁ AQUÍ
+          </p>
+
+          <h2 class="media-card__title">
+            ¡SABOR<br>
+            EN CADA MORDIDA!
+          </h2>
+
+          <a class="media-card__link" href="#contacto">
+            Encuéntranos <span>↗</span>
+          </a>
+
+        </div>
+
+        <button class="video-toggle"
+          type="button"
+          data-video-toggle
+          aria-label="Reproducir video"
+          aria-pressed="false">
+
+          <span data-toggle-icon>▶</span>
+          <span data-toggle-text>Reproducir video</span>
+
+        </button>
+
+      </article>
+
+
+      <!-- IMAGEN 2 -->
+      <article class="media-card">
+
+        <img
+          class="media-card__media"
+          src="img/HERO2.jpeg"
+          alt="Banderillas PANKOS"
+          loading="lazy">
+
+        <div class="media-card__shade"></div>
+
+        <div class="media-card__content">
+
+          <p class="media-card__number">
+            TU NUEVO FAVORITO
+          </p>
+
+          <h2 class="media-card__title">
+            ELIGE TU<br>
+            ANTOJO
+          </h2>
+
+          <a class="media-card__link" href="#productos">
+            Ver productos <span>↗</span>
+          </a>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- SECCIÓN NOSOTROS -->
+    <section class="story section-space">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">¿POR QUÉ PANKOS?</p>
+
+        <h2>
+          Un antojo diferente,<br>
+          <span>hecho para ti.</span>
+        </h2>
+
+      </div>
+
+      <p class="story-copy">
+        Queremos que cada visita sea una experiencia deliciosa.
+        Preparamos banderillas inspiradas en la comida callejera
+        coreana, con combinaciones para que encuentres tu favorita.
+      </p>
+
+    </section>
+
+
+    <!-- PRODUCTOS -->
+    <section class="products section-space" id="productos">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">ALGO DELICIOSO TE ESPERA</p>
+
+        <h2>
+          Nuestros <span>antojos</span>
+        </h2>
+
+        <p class="section-description">
+          Explora algunos de los sabores e ingredientes
+          que forman parte del mundo PANKOS.
+        </p>
+
+      </div>
+
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <img src="img/BONELESS.png" alt="Boneless">
+          <h3>Boneless</h3>
+          <p>Una opción llena de sabor.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/CHEETOS POOFS.png" alt="Cheetos Poofs">
+          <h3>Cheetos Poofs</h3>
+          <p>Un toque crujiente y divertido.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/CHOCO-ALMENDRA.png" alt="Choco almendra">
+          <h3>Choco-almendra</h3>
+          <p>Para quienes aman lo dulce.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/DORITOS.png" alt="Doritos">
+          <h3>Doritos</h3>
+          <p>Un sabor intenso y crujiente.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/ELOTE.png" alt="Elote">
+          <h3>Elote</h3>
+          <p>Un clásico que nunca falla.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/FLAMINHOT.png" alt="Flamin Hot">
+          <h3>Flamin' Hot</h3>
+          <p>Para un antojo con intensidad.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/FRESA.png" alt="Fresa">
+          <h3>Fresa</h3>
+          <p>Un toque dulce y especial.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/LECHERA Y CANELA.png" alt="Lechera y canela">
+          <h3>Lechera y canela</h3>
+          <p>Una combinación dulce.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/MALVAVISCO.png" alt="Malvavisco">
+          <h3>Malvavisco</h3>
+          <p>Suave y delicioso.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/MATCHA.png" alt="Matcha">
+          <h3>Matcha</h3>
+          <p>Un sabor diferente.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/MIXTA.png" alt="Mixta">
+          <h3>Mixta</h3>
+          <p>Una mezcla para probar.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/NUTELLA.png" alt="Nutella">
+          <h3>Nutella</h3>
+          <p>Un favorito para los amantes del chocolate.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/OREO.png" alt="Oreo">
+          <h3>Oreo</h3>
+          <p>Un toque clásico y dulce.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/PANKO.png" alt="Panko">
+          <h3>Panko</h3>
+          <p>El toque crujiente tradicional.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/PAPA.png" alt="Papa">
+          <h3>Papa</h3>
+          <p>Un exterior doradito y crujiente.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/RAMEN.png" alt="Ramen">
+          <h3>Ramen</h3>
+          <p>Inspiración coreana en cada mordida.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/REDVELVET.png" alt="Red Velvet">
+          <h3>Red Velvet</h3>
+          <p>Un antojo con personalidad.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/RUFFLES SALSA INGLESA.png" alt="Ruffles salsa inglesa">
+          <h3>Ruffles salsa inglesa</h3>
+          <p>Un giro salado y sabroso.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/suizo.png" alt="Suizo">
+          <h3>Suizo</h3>
+          <p>Una opción para disfrutar.</p>
+        </article>
+
+        <article class="product-card">
+          <img src="img/TAKIS AZULES.png" alt="Takis azules">
+          <h3>Takis azules</h3>
+          <p>Un toque atrevido y crujiente.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section class="contact section-space" id="contacto">
+
+      <p class="eyebrow">¡QUEREMOS CONSENTIRTE!</p>
+
+      <h2>¿Se te antojó?</h2>
+
+      <p>
+        Acércate a PANKOS y descubre tu próxima
+        banderilla favorita.
+      </p>
+
+      <a class="primary-button" href="mailto:contacto@pankos.com">
+        Contáctanos
+      </a>
+
+      <p class="contact-note">
+        Síguenos en nuestras redes sociales.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer-Pankos">
+
+    <div class="container footer-grid">
+
+      <!-- LOGO -->
+      <div class="footer-logo">
+
+        <a href="#inicio" class="footer-brand">
+          <img src="img/logo-pankos.png" alt="Logo PANKOS">
+        </a>
+
+        <p>Banderillas coreanas hechas para disfrutar.</p>
+
+      </div>
+
+
+      <!-- ENLACES -->
+      <div class="footer-links">
+
+        <div class="footer-col">
+
+          <h4>QUÉ HACEMOS</h4>
+
+          <ul>
+            <li><a href="#productos">Menú</a></li>
+            <li><a href="#productos">Nuestros sabores</a></li>
+          </ul>
+
+        </div>
+
+
+        <div class="footer-col">
+
+          <h4>SUCURSALES</h4>
+
+          <ul>
+            <li>
+              <a href="https://maps.app.goo.gl/oj9Aoe5CDnzcCfQWA"
+              target="_blank" rel="noopener noreferrer">CDMX</a>
+            </li>
+          </ul>
+
+        </div>
+
+
+        <div class="footer-col">
+
+          <h4>QUIÉNES SOMOS</h4>
+
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#inicio">Historia</a></li>
+          </ul>
+
+        </div>
+
+      </div>
+
+
+      <!-- REDES SOCIALES -->
+      <div class="footer-social">
+
+        <h4>SÍGUENOS</h4>
+
+        <div class="social-icons">
+
+          <a
+            href="https://www.facebook.com/treboldeluna1427?locale=es_LA"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+          </a>
+
+
+          <a
+            href="https://www.instagram.com/pankos_banderillas_coreanas/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+
+            <i class="fa-brands fa-instagram"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+
+      <p>© 2026 PANKOS · Banderillas coreanas</p>
+
+      <p>Diseñado por Diana García</p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
