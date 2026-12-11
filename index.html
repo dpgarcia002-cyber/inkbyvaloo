@@ -36,6 +36,15 @@
         <a href="#contacto">Contacto</a>
       </nav>
 
+      <!-- CARRITO DE COMPRAS -->
+      <div class="header-carry">
+        <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carrito de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+      </div>
+
       <button class="menu-toggle" type="button"
         aria-label="Abrir menú"
         aria-expanded="false"
@@ -60,8 +69,6 @@
     <a href="#contacto">Contacto</a>
 
   </nav>
-
-
   <main>
 
     <!-- PORTADA PRINCIPAL -->
@@ -247,129 +254,9 @@
       </div>
 
 
-      <!-- CUADRÍCULA DE PRODUCTOS -->
-      <div class="product-grid">
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/BONELESS.png" alt="Boneless">
-          <h3>Boneless</h3>
-          <p>Una opción llena de sabor.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/CHEETOS POOFS.png" alt="Cheetos Poofs">
-          <h3>Cheetos Poofs</h3>
-          <p>Un toque crujiente y divertido.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/CHOCO-ALMENDRA.png" alt="Choco almendra">
-          <h3>Choco-almendra</h3>
-          <p>Para quienes aman lo dulce.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/DORITOS.png" alt="Doritos">
-          <h3>Doritos</h3>
-          <p>Un sabor intenso y crujiente.</p>
-        </article>
-
-        <article class="product-card" data-category="clasicas">
-          <img src="img/ELOTE.png" alt="Elote">
-          <h3>Elote</h3>
-          <p>Un clásico que nunca falla.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/FLAMINHOT.png" alt="Flamin Hot">
-          <h3>Flamin' Hot</h3>
-          <p>Para un antojo con intensidad.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/FRESA.png" alt="Fresa">
-          <h3>Fresa</h3>
-          <p>Un toque dulce y especial.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/LECHERA Y CANELA.png" alt="Lechera y canela">
-          <h3>Lechera y canela</h3>
-          <p>Una combinación dulce.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/MALVAVISCO.png" alt="Malvavisco">
-          <h3>Malvavisco</h3>
-          <p>Suave y delicioso.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/MATCHA.png" alt="Matcha">
-          <h3>Matcha</h3>
-          <p>Un sabor diferente.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/MIXTA.png" alt="Mixta">
-          <h3>Mixta</h3>
-          <p>Una mezcla para probar.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/NUTELLA.png" alt="Nutella">
-          <h3>Nutella</h3>
-          <p>Un favorito para los amantes del chocolate.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/OREO.png" alt="Oreo">
-          <h3>Oreo</h3>
-          <p>Un toque clásico y dulce.</p>
-        </article>
-
-        <article class="product-card" data-category="clasicas">
-          <img src="img/PANKO.png" alt="Panko">
-          <h3>Panko</h3>
-          <p>El toque crujiente tradicional.</p>
-        </article>
-
-        <article class="product-card" data-category="clasicas">
-          <img src="img/PAPA.png" alt="Papa">
-          <h3>Papa</h3>
-          <p>Un exterior doradito y crujiente.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/RAMEN.png" alt="Ramen">
-          <h3>Ramen</h3>
-          <p>Inspiración coreana en cada mordida.</p>
-        </article>
-
-        <article class="product-card" data-category="dulces">
-          <img src="img/REDVELVET.png" alt="Red Velvet">
-          <h3>Red Velvet</h3>
-          <p>Un antojo con personalidad.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/RUFFLES SALSA INGLESA.png" alt="Ruffles salsa inglesa">
-          <h3>Ruffles salsa inglesa</h3>
-          <p>Un giro salado y sabroso.</p>
-        </article>
-
-        <article class="product-card" data-category="clasicas">
-          <img src="img/suizo.png" alt="Suizo">
-          <h3>Suizo</h3>
-          <p>Una opción para disfrutar.</p>
-        </article>
-
-        <article class="product-card" data-category="especiales">
-          <img src="img/TAKIS AZULES.png" alt="Takis azules">
-          <h3>Takis azules</h3>
-          <p>Un toque atrevido y crujiente.</p>
-        </article>
-
+      <!-- CUADRÍCULA DE PRODUCTOS: LOS PRODUCTOS SE CARGAN DESDE script.js -->
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <!-- JavaScript agrega aquí las 20 banderillas de PANKOS. -->
       </div>
 
 
